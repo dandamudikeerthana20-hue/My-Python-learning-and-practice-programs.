@@ -1,0 +1,5 @@
+name = "Keerthana"
+
+print("Hello!")
+print("Welcome to my Python journey")
+print(name)
